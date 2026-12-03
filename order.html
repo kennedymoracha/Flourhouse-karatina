@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4">
+  <meta name="description" content="Place an order with Flourhouse Karatina. Choose your fresh bakes and pickup details.">
+  <title>Place your order — Flourhouse Karatina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Flourhouse Karatina home"><span class="brand-mark" aria-hidden="true">f.</span><span class="brand-name">flourhouse<span>KARATINA</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="shop.html">Shop cakes</a><a class="nav-link" href="services.html">Celebrations</a><a class="nav-link nav-cta" href="shop.html">Back to shop <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="order-page">
+      <div class="order-heading"><div><p class="eyebrow">A GOOD CHOICE, THAT</p><h1>Your order, <em>your way.</em></h1></div><div class="breadcrumbs"><a href="shop.html">Shop</a><span> / </span><span>Your order</span></div></div>
+      <div class="order-layout">
+        <form class="order-form" data-order-form>
+          <section class="form-panel">
+            <div class="panel-heading"><span class="step-number">01</span><div><h2>Who's the lucky one?</h2><p>We'll need a few details to get your order just right.</p></div></div>
+            <div class="form-row"><label>First name<input name="firstName" autocomplete="given-name" placeholder="Your first name" required></label><label>Last name<input name="lastName" autocomplete="family-name" placeholder="Your last name" required></label></div>
+            <div class="form-row"><label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="+254 ..." required></label><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label></div>
+          </section>
+          <section class="form-panel">
+            <div class="panel-heading"><span class="step-number">02</span><div><h2>When should we have it ready?</h2><p>We bake fresh, so please give us at least a day's notice.</p></div></div>
+            <div class="form-row"><label>Pickup date<input name="pickupDate" type="date" required></label><label>Pickup time<select name="pickupTime" required><option value="">Choose a time</option><option>9:00 AM – 12:00 PM</option><option>12:00 PM – 3:00 PM</option><option>3:00 PM – 6:00 PM</option></select></label></div>
+            <label>Anything we should know?<textarea name="notes" rows="3" placeholder="A message on the cake, allergies, or a little note for us..."></textarea></label>
+          </section>
+          <section class="form-panel">
+            <div class="panel-heading"><span class="step-number">03</span><div><h2>How would you like to pay?</h2><p>We'll confirm your order and payment details with you.</p></div></div>
+            <label class="payment-option"><input type="radio" name="payment" value="Pay on pickup" checked><span class="payment-icon" aria-hidden="true">♡</span><span><strong>Pay on pickup</strong><small>Cash or M-Pesa when you collect</small></span><span class="radio-dot"></span></label>
+            <label class="payment-option"><input type="radio" name="payment" value="M-Pesa"><span class="payment-icon" aria-hidden="true">↗</span><span><strong>M-Pesa</strong><small>We'll share payment details when we confirm</small></span><span class="radio-dot"></span></label>
+          </section>
+          <button class="button button-primary button-full order-submit" type="submit">Place my order <span aria-hidden="true">→</span></button>
+          <p class="form-privacy">No payment is taken here. We'll contact you to confirm your order.</p>
+          <p class="form-message" data-order-message role="status" aria-live="polite"></p>
+        </form>
+        <aside class="order-summary">
+          <div class="summary-heading"><h2>Your little bundle</h2><a href="shop.html">Change</a></div>
+          <div data-order-product></div>
+          <div class="quantity-control"><span>Quantity</span><div><button type="button" data-quantity-minus aria-label="Decrease quantity">−</button><span data-quantity>1</span><button type="button" data-quantity-plus aria-label="Increase quantity">+</button></div></div>
+          <div class="summary-line"><span>Subtotal</span><strong data-subtotal></strong></div>
+          <div class="summary-line"><span>Pickup</span><span>Free</span></div>
+          <div class="summary-total"><span>Total</span><strong data-total></strong></div>
+          <div class="summary-footnote"><span aria-hidden="true">✳</span><p>All our bakes are made fresh to order in Karatina. Give us a little notice and we'll make it lovely.</p></div>
+          <a class="summary-continue" href="shop.html">← Keep browsing the bakes</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">f.</span><span class="brand-name">flourhouse<span>KARATINA</span></span></a><p>Good things are rising in Karatina.</p>
+    <div class="footer-links"><a href="shop.html">Shop</a><a href="services.html">Celebrations</a><a href="services.html#contact">Get in touch</a></div><small>© <span data-year></span> Flourhouse Karatina. Baked with love.</small>
+  </footer>
+</body>
+</html>
