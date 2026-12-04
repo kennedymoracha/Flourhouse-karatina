@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4">
+  <meta name="description" content="Contact Flourhouse Karatina for opening details, product enquiries and celebration bookings.">
+  <title>Contact us — Flourhouse Karatina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Flourhouse Karatina home"><span class="brand-mark" aria-hidden="true">f.</span><span class="brand-name">flourhouse<span>KARATINA</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="shop.html">Shop cakes</a><a class="nav-link" href="services.html">Celebrations</a><a class="nav-link" href="about.html">About</a><a class="nav-link active" href="contact.html">Contact</a><a class="nav-link nav-cta" href="shop.html">Order now <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero contact-hero">
+      <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+      <h1>Say a little<br><em>hello.</em></h1>
+      <p>Questions, cravings or big plans—we're here and happy to help.</p>
+    </section>
+    <section class="contact-section">
+      <div class="contact-details">
+        <p class="eyebrow">FIND YOUR WAY TO US</p>
+        <h2>Good things<br><em>are close.</em></h2>
+        <div class="contact-list">
+          <article><span aria-hidden="true">⌂</span><div><strong>Visit our bakery</strong><p>Karatina Town, Nyeri County<br>Kenya</p></div></article>
+          <article><span aria-hidden="true">◷</span><div><strong>Have a question?</strong><p>Use the form to ask about our bakes, orders, or celebration bookings.</p></div></article>
+          <article><span aria-hidden="true">↗</span><div><strong>Planning something sweet?</strong><p>Send us a note and tell us what you're dreaming up.</p></div></article>
+        </div>
+      </div>
+      <form class="contact-form" data-contact-form>
+        <div class="form-heading"><span>✦ &nbsp; SEND US A NOTE</span><span>6 / 6</span></div>
+        <label>Your name<input name="name" autocomplete="name" placeholder="How should we call you?" required></label>
+        <div class="form-row">
+          <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="+254 ..."></label>
+        </div>
+        <label>What's on your mind?<select name="subject" required><option value="">Choose a topic</option><option>General question</option><option>Product enquiry</option><option>Custom cake</option><option>Celebration booking</option><option>Something else</option></select></label>
+        <label>Your message<textarea name="message" rows="5" placeholder="Tell us a little more..." required></textarea></label>
+        <button class="button button-primary button-full" type="submit">Send message <span aria-hidden="true">→</span></button>
+        <p class="form-message" data-contact-message role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">f.</span><span class="brand-name">flourhouse<span>KARATINA</span></span></a><p>Good things are rising in Karatina.</p>
+    <div class="footer-links"><a href="shop.html">Shop</a><a href="services.html">Celebrations</a><a href="about.html">About</a><a href="contact.html">Get in touch</a></div><small>© <span data-year></span> Flourhouse Karatina. Baked with love.</small>
+  </footer>
+</body>
+</html>

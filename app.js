@@ -246,3 +246,27 @@ if (bookingForm) {
     window.location.href = `mailto:${orderEmail}?subject=${subject}&body=${body}`;
   });
 }
+
+const contactForm = document.querySelector("[data-contact-form]");
+if (contactForm) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!contactForm.reportValidity()) return;
+    const values = new FormData(contactForm);
+    const details = [
+      `Hello Flourhouse,`,
+      ``,
+      `Name: ${values.get("name")}`,
+      `Email: ${values.get("email")}`,
+      `Phone: ${values.get("phone") || "Not provided"}`,
+      `Subject: ${values.get("subject")}`,
+      ``,
+      `${values.get("message")}`
+    ].join("\n");
+    const subject = encodeURIComponent(`Website enquiry — ${values.get("subject")}`);
+    const body = encodeURIComponent(details);
+    const message = document.querySelector("[data-contact-message]");
+    if (message) message.textContent = "Your email app should open with this message. Review and send it to reach our team.";
+    window.location.href = `mailto:${orderEmail}?subject=${subject}&body=${body}`;
+  });
+}
