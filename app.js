@@ -3,7 +3,7 @@ const products = [
     id: "berry-celebration-cake",
     name: "Berry celebration cake",
     category: "Cakes",
-    price: 2800,
+    price: 1200,
     description: "Vanilla sponge, silky cream & a tumble of berries.",
     image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80",
     tag: "A house favourite"
@@ -12,7 +12,7 @@ const products = [
     id: "chocolate-cloud-cake",
     name: "Chocolate cloud cake",
     category: "Cakes",
-    price: 3200,
+    price: 250,
     description: "Deep chocolate layers with a soft, dreamy finish.",
     image: "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=800&q=80",
     tag: "Chocolate lover"
@@ -21,7 +21,7 @@ const products = [
     id: "vanilla-cupcake-box",
     name: "Vanilla cupcake box",
     category: "Cakes",
-    price: 1200,
+    price: 120,
     description: "Six fluffy little cakes, swirled and ready to share.",
     image: "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=80",
     tag: "Box of 6"
@@ -30,7 +30,7 @@ const products = [
     id: "cinnamon-morning-rolls",
     name: "Cinnamon morning rolls",
     category: "Pastries",
-    price: 850,
+    price: 85,
     description: "A soft, buttery batch with a cinnamon-sugar swirl.",
     image: "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=80",
     tag: "Best with tea"
@@ -39,7 +39,7 @@ const products = [
     id: "butter-croissants",
     name: "Butter croissants",
     category: "Pastries",
-    price: 350,
+    price: 300,
     description: "Golden, flaky layers, baked fresh each morning.",
     image: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
     tag: "Fresh daily"
@@ -48,7 +48,7 @@ const products = [
     id: "strawberry-shortcake",
     name: "Strawberry shortcake",
     category: "Cakes",
-    price: 2600,
+    price: 200,
     description: "Cloud-soft sponge, fresh strawberries & cream.",
     image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
     tag: "Seasonal favourite"
@@ -66,7 +66,7 @@ const products = [
     id: "lemon-drizzle-loaf",
     name: "Lemon drizzle loaf",
     category: "Pastries",
-    price: 950,
+    price: 150,
     description: "Bright lemon, tender crumb, just enough sweetness.",
     image: "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=800&q=80",
     tag: "A little sunshine"
