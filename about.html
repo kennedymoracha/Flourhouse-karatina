@@ -14,14 +14,15 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Flourhouse Karatina home"><span class="brand-mark" aria-hidden="true">f.</span><span class="brand-name">flourhouse<span>KARATINA</span></span></a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
       <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="shop.html">Shop cakes</a><a class="nav-link" href="services.html">Celebrations</a><a class="nav-link active" href="about.html">About</a><a class="nav-link" href="contact.html">Contact</a><a class="nav-link nav-cta" href="shop.html">Order now <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
-  <main>
+  <main id="main-content">
     <section class="page-hero about-hero">
       <p class="eyebrow">A NEIGHBOURHOOD BAKERY, WITH A BIG HEART</p>
       <h1>A little flour.<br><em>A lot of love.</em></h1>

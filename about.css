@@ -6,9 +6,9 @@
 .about-copy { max-width: 430px; }
 .about-copy h2 { margin-bottom: 18px; }
 .about-copy p:not(.eyebrow) { color: var(--muted); font-size: 14px; line-height: 1.85; }
-.values-section { padding: 82px 10.1%; background: #c9ddbc; color: var(--cream); }
-.values-section .eyebrow { color: #e4d4bc; }
-.values-section h2 em { color: #f4d8c8; }
+.values-section { padding: 82px 10.1%; background: var(--olive); color: var(--cream); }
+.values-section .eyebrow { color: #f0dfca; }
+.values-section h2 em { color: #f1dfd0; }
 .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 34px; }
 .values-grid article { min-height: 190px; padding: 25px 22px; border: 1px solid rgba(255, 250, 244, .22); }
 .values-grid span { color: #d9c9ac; font: 13px var(--serif); }

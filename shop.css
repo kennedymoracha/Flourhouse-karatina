@@ -4,7 +4,7 @@
 .shop-toolbar > p { margin: 0; color: var(--muted); font-size: 13px; }
 .shop-toolbar > p strong { color: var(--ink); }
 .filter-list { display: flex; gap: 7px; }
-.filter-button { padding: 7px 12px; border: 1px solid transparent; border-radius: 2px; background: transparent; color: #71635b; font-size: 12px; font-weight: 600; cursor: pointer; }
+.filter-button { padding: 8px 12px; border: 1px solid transparent; border-radius: 2px; background: transparent; color: #71635b; font-size: 12px; font-weight: 700; cursor: pointer; }
 .filter-button:hover, .filter-button.active { border-color: #dfd1c5; background: #fffdf9; color: var(--brown); }
 .shop-product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 33px; }
 .shop-product-grid .product-image { height: 235px; }

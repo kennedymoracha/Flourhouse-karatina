@@ -1,0 +1,85 @@
+.admin-body { min-height: 100vh; background: #eee7dc; }
+[hidden] { display: none !important; }
+.admin-login { min-height: 100vh; display: grid; grid-template-columns: minmax(230px, .7fr) minmax(340px, 1.3fr); align-items: stretch; }
+.login-brand { display: flex; align-items: flex-start; padding: 42px clamp(28px, 7vw, 90px); background: var(--olive); }
+.login-brand .brand-mark { background: var(--cream); color: var(--olive); }
+.login-brand .brand-name { color: var(--cream); }
+.login-brand .brand-name span { color: #e1dbc9; }
+.login-card { width: min(430px, calc(100% - 48px)); align-self: center; justify-self: center; }
+.login-card h1 { margin-bottom: 12px; font-size: clamp(48px, 7vw, 72px); }
+.login-card h1 em { display: block; }
+.login-copy { max-width: 340px; margin-bottom: 28px; color: var(--muted); }
+.login-card label { display: block; margin-bottom: 16px; color: var(--ink); font-size: 13px; font-weight: 800; }
+.login-card input { margin-top: 7px; }
+.login-error { min-height: 21px; margin: 10px 0 0; color: #9d3d32; font-size: 13px; }
+.demo-note { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.8; }
+.demo-note code { color: var(--ink); font-family: monospace; }
+
+.admin-shell { min-height: 100vh; display: grid; grid-template-columns: 220px minmax(0, 1fr); background: #f7f2e8; }
+.admin-sidebar { display: flex; flex-direction: column; padding: 28px 24px; border-right: 1px solid var(--line); background: var(--cream); }
+.admin-nav { margin-top: 48px; }
+.admin-nav-link { width: 100%; height: 42px; border: 0; border-left: 3px solid var(--brown); background: #efe6d9; color: var(--brown-dark); text-align: left; padding: 0 13px; font-size: 13px; font-weight: 800; }
+.admin-signout { margin-top: auto; height: 42px; border: 1px solid var(--line); border-radius: 2px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 800; }
+.admin-signout:hover { border-color: var(--brown); color: var(--brown); }
+.admin-content { min-width: 0; padding: 42px clamp(24px, 4vw, 58px) 56px; }
+.admin-header { display: flex; align-items: end; justify-content: space-between; margin-bottom: 28px; }
+.admin-header .eyebrow { margin-bottom: 7px; }
+.admin-header h1 { margin: 0; font-size: 48px; }
+.admin-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--paper); }
+.admin-metrics article { min-height: 108px; display: flex; flex-direction: column; justify-content: space-between; padding: 18px 20px; border-right: 1px solid var(--line); }
+.admin-metrics article:last-child { border-right: 0; }
+.admin-metrics span { color: var(--muted); font-size: 12px; font-weight: 700; }
+.admin-metrics strong { color: var(--brown); font: 600 34px var(--serif); }
+.admin-tools { display: grid; grid-template-columns: minmax(220px, 1fr) 210px; gap: 14px; margin: 20px 0 14px; }
+.admin-tools label { color: var(--muted); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .8px; }
+.admin-tools input, .admin-tools select { margin-top: 6px; }
+.orders-table-wrap { border: 1px solid var(--line); background: var(--paper); }
+.orders-table-header, .order-row { display: grid; grid-template-columns: 1.1fr 1.35fr 1.15fr .7fr 1fr; align-items: center; gap: 14px; }
+.orders-table-header { min-height: 42px; padding: 0 16px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 10px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+.order-row { min-height: 82px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.order-row:last-child { border-bottom: 0; }
+.order-main strong, .order-customer strong { display: block; color: var(--ink); font-size: 13px; }
+.order-main span, .order-customer span, .order-pickup span { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+.order-total { color: var(--ink); font-size: 13px; font-weight: 800; }
+.order-status { min-width: 0; }
+.order-status select { min-height: 38px; margin: 0; padding: 7px 9px; font-size: 12px; font-weight: 800; }
+.status-pending { background: #fff7df; }
+.status-accepted { background: #edf3ea; }
+.status-preparing { background: #f2e8dd; }
+.status-ready { background: #e5edf0; }
+.status-completed { background: #e8eee2; }
+.status-cancelled { background: #f2e3e0; }
+.empty-orders { margin: 0; padding: 42px 16px; color: var(--muted); text-align: center; }
+
+@media (max-width: 900px) {
+  .admin-shell { grid-template-columns: 180px minmax(0, 1fr); }
+  .admin-metrics { grid-template-columns: repeat(2, 1fr); }
+  .admin-metrics article:nth-child(2) { border-right: 0; }
+  .admin-metrics article:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .orders-table-header { display: none; }
+  .order-row { grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+  .order-status { grid-column: 1 / span 2; }
+  .order-status select { width: 100%; }
+}
+
+@media (max-width: 640px) {
+  .admin-login { grid-template-columns: 1fr; align-content: start; }
+  .login-brand { min-height: 96px; align-items: center; padding: 24px 20px; }
+  .login-card { width: calc(100% - 40px); padding: 42px 0 50px; }
+  .login-card h1 { font-size: 48px; }
+  .admin-shell { display: block; }
+  .admin-sidebar { min-height: 76px; flex-direction: row; align-items: center; padding: 14px 20px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .admin-nav { margin: 0 0 0 auto; }
+  .admin-nav-link { display: none; }
+  .admin-signout { width: auto; margin: 0 0 0 14px; padding: 0 12px; }
+  .admin-content { padding: 28px 20px 44px; }
+  .admin-header { align-items: flex-start; }
+  .admin-header h1 { font-size: 42px; }
+  .admin-header .button { width: 46px; overflow: hidden; gap: 30px; padding: 0 14px; white-space: nowrap; }
+  .admin-metrics { grid-template-columns: repeat(2, 1fr); }
+  .admin-metrics article { min-height: 92px; padding: 15px; }
+  .admin-metrics strong { font-size: 30px; }
+  .admin-tools { grid-template-columns: 1fr; }
+  .order-row { grid-template-columns: 1fr; min-height: unset; padding: 16px; }
+  .order-status { grid-column: 1; }
+}

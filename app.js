@@ -110,6 +110,21 @@ if (menuToggle && mainNav) {
     menuToggle.setAttribute("aria-expanded", String(isOpen));
     menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
   });
+  mainNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      mainNav.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+    });
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && mainNav.classList.contains("is-open")) {
+      mainNav.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+      menuToggle.focus();
+    }
+  });
 }
 
 const featuredProducts = document.querySelector("[data-featured-products]");
@@ -186,6 +201,27 @@ if (orderProduct) {
       if (!orderForm.reportValidity()) return;
       const values = new FormData(orderForm);
       const fullName = `${values.get("firstName")} ${values.get("lastName")}`.trim();
+      const orderTotal = selectedProduct.price * quantity;
+      const orderRecord = {
+        id: `FH-${Date.now().toString().slice(-6)}`,
+        createdAt: new Date().toISOString(),
+        customerName: fullName,
+        phone: values.get("phone"),
+        email: values.get("email"),
+        product: selectedProduct.name,
+        category: selectedProduct.category,
+        quantity,
+        unitPrice: selectedProduct.price,
+        total: orderTotal,
+        pickupDate: values.get("pickupDate"),
+        pickupTime: values.get("pickupTime"),
+        payment: values.get("payment"),
+        notes: values.get("notes") || "",
+        status: "Pending"
+      };
+      const savedOrders = JSON.parse(localStorage.getItem("flourhouseOrders") || "[]");
+      savedOrders.unshift(orderRecord);
+      localStorage.setItem("flourhouseOrders", JSON.stringify(savedOrders));
       const messageBody = [
         `Hello Flourhouse, I'd like to place an order.`,
         ``,
@@ -194,7 +230,7 @@ if (orderProduct) {
         `Email: ${values.get("email")}`,
         `Item: ${selectedProduct.name}`,
         `Quantity: ${quantity}`,
-        `Total: ${formatPrice(selectedProduct.price * quantity)}`,
+        `Total: ${formatPrice(orderTotal)}`,
         `Pickup date: ${values.get("pickupDate")}`,
         `Pickup time: ${values.get("pickupTime")}`,
         `Payment preference: ${values.get("payment")}`,

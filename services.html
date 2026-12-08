@@ -14,14 +14,15 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Flourhouse Karatina home"><span class="brand-mark" aria-hidden="true">f.</span><span class="brand-name">flourhouse<span>KARATINA</span></span></a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
       <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="shop.html">Shop cakes</a><a class="nav-link active" href="services.html">Celebrations</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="contact.html">Contact</a><a class="nav-link nav-cta" href="services.html#booking">Book a date <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
-  <main>
+  <main id="main-content">
     <section class="page-hero services-hero">
       <p class="eyebrow">HERE FOR YOUR BIG & LITTLE DAYS</p>
       <h1>Let's make it<br><em>memorable.</em></h1>
@@ -56,7 +57,7 @@
         <div class="booking-aside"><span aria-hidden="true">✳</span><p><strong>A note on timing</strong><br>For the best results, please get in touch at least a week ahead for custom cakes and setups.</p></div>
       </div>
       <form class="booking-form" data-booking-form>
-        <div class="form-heading"><span>✦ &nbsp; YOUR CELEBRATION ENQUIRY</span><span>1 / 2</span></div>
+        <div class="form-heading"><span>YOUR CELEBRATION ENQUIRY</span></div>
         <label>Your name<input name="name" autocomplete="name" placeholder="How should we call you?" required></label>
         <div class="form-row">
           <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="+254 ..." required></label>

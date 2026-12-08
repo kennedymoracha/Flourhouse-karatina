@@ -6,7 +6,7 @@
 .services-section .section-heading { margin-bottom: 34px; }
 .heading-aside { max-width: 300px; margin: 0 0 6px; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-.service-card { background: var(--paper); }
+.service-card { background: var(--paper); border-bottom: 1px solid var(--line); }
 .service-card > img { height: 218px; }
 .service-card-copy { min-height: 231px; position: relative; padding: 23px 20px 21px; }
 .service-number { position: absolute; top: 24px; right: 20px; color: #c9b5a4; font: 13px var(--serif); }

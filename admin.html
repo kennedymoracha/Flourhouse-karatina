@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2d2924">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin — Flourhouse Karatina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-body">
+  <a class="skip-link" href="#admin-main">Skip to admin content</a>
+
+  <main id="admin-main">
+    <section class="admin-login" data-login-panel>
+      <div class="login-brand">
+        <a class="brand" href="index.html" aria-label="Return to Flourhouse Karatina">
+          <span class="brand-mark" aria-hidden="true">f.</span>
+          <span class="brand-name">flourhouse<span>KARATINA</span></span>
+        </a>
+      </div>
+      <form class="login-card" data-login-form>
+        <p class="eyebrow">PRIVATE WORKSPACE</p>
+        <h1>Admin <em>login</em></h1>
+        <p class="login-copy">Sign in to review and update Flourhouse orders.</p>
+        <label>Username
+          <input name="username" autocomplete="username" placeholder="Enter username" required>
+        </label>
+        <label>Password
+          <input name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+        </label>
+        <button class="button button-primary button-full" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        <p class="login-error" data-login-error role="alert" aria-live="polite"></p>
+        <p class="demo-note"><strong>Demo access</strong><br>Username: <code>admin</code> · Password: <code>flourhouse</code></p>
+      </form>
+    </section>
+
+    <section class="admin-shell" data-admin-panel hidden>
+      <aside class="admin-sidebar">
+        <a class="brand" href="index.html" aria-label="Flourhouse Karatina home">
+          <span class="brand-mark" aria-hidden="true">f.</span>
+          <span class="brand-name">flourhouse<span>KARATINA</span></span>
+        </a>
+        <nav class="admin-nav" aria-label="Admin navigation">
+          <button class="admin-nav-link active" type="button" data-view="orders">Orders</button>
+        </nav>
+        <button class="admin-signout" type="button" data-signout>Sign out</button>
+      </aside>
+
+      <div class="admin-content">
+        <header class="admin-header">
+          <div>
+            <p class="eyebrow">ADMIN WORKSPACE</p>
+            <h1>Orders</h1>
+          </div>
+          <button class="button button-primary" type="button" data-refresh>Refresh <span aria-hidden="true">↻</span></button>
+        </header>
+
+        <section class="admin-metrics" aria-label="Order summary">
+          <article><span>All orders</span><strong data-metric-all>0</strong></article>
+          <article><span>Pending</span><strong data-metric-pending>0</strong></article>
+          <article><span>In progress</span><strong data-metric-progress>0</strong></article>
+          <article><span>Completed</span><strong data-metric-completed>0</strong></article>
+        </section>
+
+        <section class="admin-tools">
+          <label class="admin-search">
+            <span>Search orders</span>
+            <input type="search" data-order-search placeholder="Name, order ID or bake">
+          </label>
+          <label class="admin-status-filter">
+            <span>Filter status</span>
+            <select data-status-filter>
+              <option value="All">All statuses</option>
+              <option value="Pending">Pending</option>
+              <option value="Accepted">Accepted</option>
+              <option value="Preparing">Preparing</option>
+              <option value="Ready">Ready for pickup</option>
+              <option value="Completed">Completed</option>
+              <option value="Cancelled">Cancelled</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="orders-table-wrap" aria-label="Customer orders">
+          <div class="orders-table-header" aria-hidden="true">
+            <span>Order</span><span>Customer</span><span>Pickup</span><span>Total</span><span>Status</span>
+          </div>
+          <div class="orders-list" data-orders-list></div>
+          <p class="empty-orders" data-empty-orders hidden>No matching orders.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
