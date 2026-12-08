@@ -1,4 +1,4 @@
-.contact-hero { background: #f6eee6; }
+.contact-hero { background: var(--cream); }
 .contact-section { display: grid; grid-template-columns: .8fr 1.2fr; gap: 9%; padding: 85px 10.1%; }
 .contact-details { max-width: 390px; }
 .contact-details h2 { margin-bottom: 30px; }

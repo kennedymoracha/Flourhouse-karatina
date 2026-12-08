@@ -21,7 +21,7 @@
 .payment-option input:checked + .payment-icon { background: #e7eddf; }
 .payment-option input:checked ~ .radio-dot { border: 4px solid var(--brown); }
 .order-submit { margin-top: 2px; }
-.order-summary { position: sticky; top: 20px; padding: 23px; border: 1px solid var(--line); background: #fffdf9; }
+.order-summary { position: sticky; top: 20px; padding: 23px; border: 1px solid var(--line); background: var(--cream); }
 .order-summary.is-invalid .quantity-control,
 .order-summary.is-invalid .summary-line,
 .order-summary.is-invalid .summary-total,

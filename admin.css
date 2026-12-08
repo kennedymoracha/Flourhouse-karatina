@@ -1,10 +1,10 @@
-.admin-body { min-height: 100vh; background: #eee7dc; }
+.admin-body { min-height: 100vh; background: var(--cream); }
 [hidden] { display: none !important; }
 .admin-login { min-height: 100vh; display: grid; grid-template-columns: minmax(230px, .7fr) minmax(340px, 1.3fr); align-items: stretch; }
-.login-brand { display: flex; align-items: flex-start; padding: 42px clamp(28px, 7vw, 90px); background: var(--olive); }
-.login-brand .brand-mark { background: var(--cream); color: var(--olive); }
-.login-brand .brand-name { color: var(--cream); }
-.login-brand .brand-name span { color: #e1dbc9; }
+.login-brand { display: flex; align-items: flex-start; padding: 42px clamp(28px, 7vw, 90px); background: var(--cream); }
+.login-brand .brand-mark { background: var(--brown); color: var(--cream); }
+.login-brand .brand-name { color: var(--ink); }
+.login-brand .brand-name span { color: var(--muted); }
 .login-card { width: min(430px, calc(100% - 48px)); align-self: center; justify-self: center; }
 .login-card h1 { margin-bottom: 12px; font-size: clamp(48px, 7vw, 72px); }
 .login-card h1 em { display: block; }
@@ -15,10 +15,10 @@
 .demo-note { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.8; }
 .demo-note code { color: var(--ink); font-family: monospace; }
 
-.admin-shell { min-height: 100vh; display: grid; grid-template-columns: 220px minmax(0, 1fr); background: #f7f2e8; }
+.admin-shell { min-height: 100vh; display: grid; grid-template-columns: 220px minmax(0, 1fr); background: var(--cream); }
 .admin-sidebar { display: flex; flex-direction: column; padding: 28px 24px; border-right: 1px solid var(--line); background: var(--cream); }
 .admin-nav { margin-top: 48px; }
-.admin-nav-link { width: 100%; height: 42px; border: 0; border-left: 3px solid var(--brown); background: #efe6d9; color: var(--brown-dark); text-align: left; padding: 0 13px; font-size: 13px; font-weight: 800; }
+.admin-nav-link { width: 100%; height: 42px; border: 0; border-left: 3px solid var(--brown); background: var(--cream); color: var(--brown-dark); text-align: left; padding: 0 13px; font-size: 13px; font-weight: 800; }
 .admin-signout { margin-top: auto; height: 42px; border: 1px solid var(--line); border-radius: 2px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; font-weight: 800; }
 .admin-signout:hover { border-color: var(--brown); color: var(--brown); }
 .admin-content { min-width: 0; padding: 42px clamp(24px, 4vw, 58px) 56px; }

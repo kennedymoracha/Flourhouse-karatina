@@ -12,7 +12,7 @@
 .shop-bottom-note > span { color: #bb8163; font-size: 17px; }
 .shop-bottom-note p { margin: 0; }
 .shop-bottom-note a { color: var(--brown); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-.small-cta { padding: 25px 10%; display: flex; align-items: center; justify-content: center; gap: 24px; background: #f4eee6; }
+.small-cta { padding: 25px 10%; display: flex; align-items: center; justify-content: center; gap: 24px; background: var(--cream); }
 .small-cta p { margin: 0; color: var(--muted); font: 16px var(--serif); }
 
 @media (min-width: 1400px) {

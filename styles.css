@@ -1,6 +1,6 @@
 :root {
   --cream: #f8f3ea;
-  --paper: #fffdf8;
+  --paper: var(--cream);
   --ink: #2d2924;
   --muted: #71685f;
   --brown: #8b5038;
@@ -50,7 +50,7 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 51px); }
 .button:hover { background: var(--brown-dark); }
 .button-primary { background: var(--brown); color: #fffaf4; }
 .button-primary:hover { background: var(--brown-dark); }
-.button-light { background: var(--cream); color: var(--brown-dark); }
+.button-light { border-color: var(--brown); background: var(--cream); color: var(--brown-dark); }
 .button span { font-size: 16px; line-height: 1; }
 .text-link { display: inline-flex; align-items: center; gap: 9px; border-bottom: 1px solid transparent; color: var(--brown); font-size: 13px; font-weight: 800; }
 .text-link:hover { border-bottom-color: currentColor; }
@@ -95,7 +95,7 @@ textarea { min-height: 91px; resize: vertical; }
 .button-full { width: 100%; }
 .form-heading { margin-bottom: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; }
 
-.site-footer { min-height: 180px; padding: 35px clamp(24px, 7.1vw, 104px); display: grid; grid-template-columns: 1fr 1fr 1.2fr; align-items: center; gap: 20px; border-top: 1px solid var(--line); background: #f0e8dc; }
+.site-footer { min-height: 180px; padding: 35px clamp(24px, 7.1vw, 104px); display: grid; grid-template-columns: 1fr 1fr 1.2fr; align-items: center; gap: 20px; border-top: 1px solid var(--line); background: var(--cream); }
 .brand-footer { grid-column: 1; grid-row: 1; justify-self: start; }
 .site-footer > p { grid-column: 1; grid-row: 2; margin: -8px 0 0 49px; color: var(--muted); font-size: 12px; }
 .footer-links { grid-column: 2; grid-row: 1 / span 2; display: flex; justify-content: center; gap: 25px; color: #71635b; font-size: 12px; font-weight: 600; }

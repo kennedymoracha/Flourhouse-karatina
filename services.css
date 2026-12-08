@@ -1,4 +1,4 @@
-.services-hero { padding-top: 67px; padding-bottom: 50px; background: #f6eee6; }
+.services-hero { padding-top: 67px; padding-bottom: 50px; background: var(--cream); }
 .services-hero h1 { font-size: clamp(50px, 6vw, 72px); }
 .services-hero > p:not(.eyebrow) { margin-bottom: 23px; }
 .services-hero .button { margin: 0 auto; }
@@ -13,11 +13,11 @@
 .service-card h3 { margin: 0 0 9px; font: 600 21px var(--serif); }
 .service-card p { min-height: 80px; margin: 0 0 16px; color: #71635b; font-size: 13px; line-height: 1.7; }
 .service-card .text-link { font-size: 12px; }
-.booking-section { padding: 87px 10.1%; display: grid; grid-template-columns: .8fr 1.2fr; gap: 9%; background: #f4eee6; }
+.booking-section { padding: 87px 10.1%; display: grid; grid-template-columns: .8fr 1.2fr; gap: 9%; background: var(--cream); }
 .booking-intro { max-width: 355px; padding-top: 12px; }
 .booking-intro h2 { margin-bottom: 17px; }
 .booking-intro > p:not(.eyebrow) { color: var(--muted); font-size: 14px; line-height: 1.8; }
-.booking-aside { display: flex; gap: 12px; margin-top: 30px; padding: 17px 15px; background: #fffbf6; }
+.booking-aside { display: flex; gap: 12px; margin-top: 30px; padding: 17px 15px; background: var(--cream); }
 .booking-aside > span { color: #bf8968; font-size: 18px; }
 .booking-aside p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
 .booking-aside strong { color: var(--ink); font-size: 13px; }
